@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <!-- Header introducing the quiz -->
+    <header>
+      <h1>Web Development Quiz</h1>
+      <p>Test your knowledge of HTML, CSS, and JavaScript! Answer each question before the timer runs out.</p>
+    </header>
+
+    <!-- Main section for timer, questions, and answer options -->
+    <main id="quiz-section">
+      <div class="timer-bar">
+        <span id="question-progress">Question 1 of 5</span>
+        <span id="timer">Time Left: 15s</span>
+      </div>
+
+      <h2 id="question-text">Question goes here...</h2>
+      <div id="options-container" class="options-list"></div>
+
+      <!-- Feedback section -->
+      <div id="feedback" class="feedback-box"></div>
+
+      <!-- Buttons to submit answers and navigate between questions -->
+      <div class="controls">
+        <button id="submit-btn">Submit Answer</button>
+        <button id="next-btn" disabled>Next Question</button>
+      </div>
+    </main>
+
+    <!-- Footer to display the user's score after finishing -->
+    <footer id="score-footer" class="hidden">
+      <h2>Quiz Completed!</h2>
+      <p id="final-score"></p>
+      <button id="restart-btn">Restart Quiz</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
