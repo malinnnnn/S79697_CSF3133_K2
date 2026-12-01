@@ -1,0 +1,93 @@
+/* Page layout and typography */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 550px;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #164e78;
+  margin-top: 0;
+}
+
+/* Form inputs and labels */
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+input[type="text"] {
+  width: 100%;
+  max-width: 260px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Button styling with hover effect */
+.button-group {
+  margin-top: 14px;
+  margin-bottom: 16px;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: #1d6fa5;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 8px;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #134b70;
+}
+
+/* Result and timestamp text */
+#result {
+  font-weight: bold;
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+#checkedTime {
+  font-size: 0.9rem;
+  color: #166534;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+/* Grade table styling */
+table {
+  width: 100%;
+  max-width: 300px;
+  border-collapse: collapse;
+  margin-top: 14px;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #164e78;
+  color: #ffffff;
+}
