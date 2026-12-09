@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 7 - Amalin Adini Portfolio</title>
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3. Side Navigation Bar -->
+    <nav class="sidenav">
+        <a href="#hero">Home</a>
+        <a href="#login-section">Member Login</a>
+        <a href="#gallery">Showcase</a>
+        <a href="#about">Profile & Skills</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <div class="main-content">
+
+        <!-- 1. Transparent Image Text (Hero Section) -->
+        <header id="hero" class="hero-section">
+            <div class="transparent-overlay">
+                <h1>Welcome to Amalin Adini's Creative Space</h1>
+                <p>Front-End Developer & Digital Designer</p>
+            </div>
+        </header>
+
+        <!-- 2. Form on Image -->
+        <section id="login-section" class="form-bg-section">
+            <form class="overlay-form" onsubmit="event.preventDefault(); alert('Logged in successfully!');">
+                <h2>Client Portal Login</h2>
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                
+                <label for="psw">Password</label>
+                <input type="password" id="psw" placeholder="Enter password" required>
+                
+                <button type="submit" class="btn">Sign In</button>
+            </form>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="section-container">
+            <h2>Featured Projects</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="slide1.jpeg" alt="Web Design Project">
+                    <div class="caption">E-Commerce Website Redesign</div>
+                </div>
+                <div class="slide fade">
+                    <img src="slide2.jpeg" alt="Mobile App Project">
+                    <div class="caption">Task Management Web App</div>
+                </div>
+                <div class="slide fade">
+                    <img src="slide3.jpeg" alt="Branding Project">
+                    <div class="caption">Interactive Data Dashboard</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card & 6. Progress Bar -->
+        <section id="about" class="section-container flex-row">
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <img src="profile1.jpeg" alt="Amalin Adini">
+                <h3>Amalin Adini</h3>
+                <p class="title">UI/UX & Web Developer</p>
+                <p>Passionate about building responsive, user-friendly websites using HTML, CSS, and JavaScript.</p>
+                
+                <!-- Offline-Safe Social Media Icons -->
+                <div class="social-icons">
+                    <a href="https://github.com" target="_blank" title="GitHub">💻 GitHub</a>
+                    <a href="https://linkedin.com" target="_blank" title="LinkedIn">💼 LinkedIn</a>
+                    <a href="https://twitter.com" target="_blank" title="Twitter">🐦 Twitter</a>
+                </div>
+            </div>
+
+            <!-- Progress Bars -->
+            <div class="skills-box">
+                <h2>Technical Skill Levels</h2>
+                <p>HTML5 & Semantic Markup</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-target="95%">0%</div>
+                </div>
+
+                <p>CSS3 & Responsive Design</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-target="90%">0%</div>
+                </div>
+
+                <p>JavaScript & DOM Manipulation</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-target="85%">0%</div>
+                </div>
+                <button class="btn" onclick="animateSkills()">Animate Skill Bars</button>
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section -->
+        <section id="faq" class="section-container">
+            <h2>Frequently Asked Questions</h2>
+            
+            <button class="collapsible">What services do you offer?</button>
+            <div class="collapsible-content">
+                <p>I specialize in custom front-end web development, responsive layouts, and interactive UI components.</p>
+            </div>
+
+            <button class="collapsible">Are you available for freelance work?</button>
+            <div class="collapsible-content">
+                <p>Yes! Use the Client Portal Login above or reach out via social media to discuss your project timeline.</p>
+            </div>
+
+            <button class="collapsible">What technologies do you use?</button>
+            <div class="collapsible-content">
+                <p>My core stack includes HTML5, CSS3, modern JavaScript (ES6+), and various front-end frameworks.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- External JavaScript Link -->
+    <script src="script.js"></script>
+</body>
+</html>
