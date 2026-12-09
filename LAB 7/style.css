@@ -1,0 +1,308 @@
+/* General Reset & Smooth Scrolling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; /* Smooth scrolling for Side Navigation */
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* 3. Side Navigation Bar */
+.sidenav {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #1e293b;
+    padding-top: 30px;
+    z-index: 100;
+}
+
+.sidenav a {
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #cbd5e1;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidenav a:hover {
+    background-color: #334155;
+    color: #ffffff;
+    border-left: 4px solid #38bdf8;
+}
+
+/* Shift main content to the right of sidenav */
+.main-content {
+    margin-left: 200px;
+}
+
+.section-container {
+    padding: 50px 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+/* 1. Transparent Image Text */
+.hero-section {
+    background-image: url('wallpaper.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.transparent-overlay {
+    background: rgba(0, 0, 0, 0.65);
+    color: #ffffff;
+    padding: 30px 50px;
+    border-radius: 8px;
+    max-width: 80%;
+}
+
+.transparent-overlay h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+/* 2. Form on Image (Added darker tint & top border to separate from Hero) */
+.form-bg-section {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.6)), url('wallpaper.jpeg');
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    border-top: 4px solid #38bdf8;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.overlay-form {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.overlay-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.btn {
+    background-color: #0284c7;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #0369a1;
+}
+
+/* 4. Automatic Slideshow */
+.slideshow-container {
+    position: relative;
+    max-width: 800px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    background-color: #1e293b;
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 400px; /* Keeps all 3 slideshow images the exact same height */
+    object-fit: cover;
+    vertical-align: middle;
+}
+
+.caption {
+    background-color: rgba(0, 0, 0, 0.75);
+    color: #fff;
+    padding: 12px;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    font-weight: 500;
+}
+
+/* 5. Profile Card & 6. Progress Bar Layout */
+.flex-row {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.profile-card {
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 300px;
+    text-align: center;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.profile-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.profile-card h3 {
+    margin-top: 15px;
+}
+
+.profile-card .title {
+    color: #64748b;
+    font-size: 14px;
+    margin: 5px 0 15px;
+}
+
+.profile-card p {
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+/* Styled Social Media Pills */
+.social-icons {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 10px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 20px;
+    border: 1px solid #cbd5e1;
+    transition: 0.2s;
+}
+
+.social-icons a:hover {
+    background-color: #0284c7;
+    color: #ffffff;
+    border-color: #0284c7;
+}
+
+/* 6. Progress Bar */
+.skills-box {
+    flex: 1;
+    min-width: 280px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.progress-container {
+    width: 100%;
+    background-color: #e2e8f0;
+    border-radius: 20px;
+    margin: 8px 0 20px 0;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 24px;
+    background-color: #0284c7;
+    text-align: right;
+    padding-right: 10px;
+    line-height: 24px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    transition: width 1.2s ease-in-out;
+}
+
+/* 7. Collapsible Section */
+.collapsible {
+    background-color: #1e293b;
+    color: white;
+    cursor: pointer;
+    padding: 16px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 16px;
+    margin-top: 8px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.active, .collapsible:hover {
+    background-color: #0284c7;
+}
+
+.collapsible-content {
+    padding: 0 18px;
+    max-height: 0;
+    overflow: hidden;
+    background-color: white;
+    transition: max-height 0.3s ease-out;
+    border-left: 3px solid #0284c7;
+}
+
+.collapsible-content p {
+    padding: 15px 0;
+}
+
+/* Responsive Adjustments for Mobile Screens */
+@media screen and (max-width: 768px) {
+    .sidenav {
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: flex;
+        justify-content: space-around;
+        padding: 10px 0;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+}
