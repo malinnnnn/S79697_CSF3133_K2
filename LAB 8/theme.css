@@ -1,0 +1,126 @@
+:root {
+  --brand: #0E7490;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-body-color: #22333B;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--bs-body-color);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+h1, h2, .display-4 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.brand-navbar,
+.brand-footer {
+  background-color: var(--brand-dark);
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  border-bottom: 2px solid transparent;
+  padding-bottom: 0.25rem;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom-color: var(--brand-accent);
+}
+
+.btn-brand-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1F2933;
+  font-weight: 600;
+}
+
+.btn-brand-accent:hover,
+.btn-brand-accent:focus {
+  background-color: #E0A332;
+  border-color: #E0A332;
+  color: #111827;
+}
+
+.hero-slide {
+  height: 440px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.55), rgba(11, 60, 73, 0.55)), url('../images/wakeup.jpeg');
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.55), rgba(11, 60, 73, 0.55)), url('../images/pantaibatuburuk.jpeg');
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.55), rgba(11, 60, 73, 0.55)), url('../images/nasidagang.jpeg');
+}
+
+.hero-text {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.bg-brand-sand {
+  background-color: var(--brand-sand);
+}
+
+.featured-room-card {
+  border: 2px solid var(--brand);
+}
+
+.badge-popular {
+  background-color: var(--brand-accent);
+  color: #1F2933;
+}
+
+.room-img-placeholder {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.room-img-1 {
+  background-image: url('../images/gardenroom.jpeg');
+}
+
+.room-img-2 {
+  background-image: url('../images/seaview.jpeg');
+  background-position: center 80%;
+}
+
+.room-img-3 {
+  background-image: url('../images/familychalet.jpeg');
+}
+
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+}
+.bg-resort-photo {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.68), rgba(255, 255, 255, 0.68)), url('../images/resort.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
