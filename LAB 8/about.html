@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FutureTech Solutions | About Us</title>
+  <!-- 1. Local Bootswatch Bootstrap Theme -->
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <!-- 2. Custom Dark Glass Branding & Overrides -->
+  <style>
+    :root { --primary: #0f172a; --accent: #0ea5e9; --glass: rgba(15, 23, 42, 0.78); --border: rgba(255, 255, 255, 0.14); --muted: #cbd5e1; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    /* Background Wallpaper & Typography Overrides */
+    body { font-family: 'Segoe UI', system-ui, sans-serif !important; color: #f8fafc !important; background: linear-gradient(rgba(15,23,42,0.72), rgba(15,23,42,0.72)), url('wallpaper.jpeg') center/cover fixed !important; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+    main { flex: 1; }
+    .container { width: 90%; max-width: 1100px; margin: 0 auto; }
+    /* Navigation Bar Styling */
+    .navbar { background: rgba(15,23,42,0.9) !important; backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 1rem 0 !important; position: sticky; top: 0; z-index: 100; }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+    .brand { color: #fff !important; text-decoration: none; font-size: 1.3rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .brand span { color: var(--accent); }
+    .nav-menu { list-style: none; display: flex; gap: 2rem; margin: 0; padding: 0; }
+    .nav-menu a { color: var(--muted); text-decoration: none; font-weight: 500; transition: 0.2s; }
+    .nav-menu a:hover, .nav-menu a.active { color: var(--accent); }
+    /* Page Header Banner */
+    .page-header { background: rgba(15,23,42,0.5); backdrop-filter: blur(6px); border-bottom: 1px solid var(--border); padding: 3rem 0; text-align: center; }
+    .page-header h1 { font-size: 2.2rem; font-weight: 700 !important; color: #fff !important; margin-bottom: 0.5rem; }
+    .page-header p { color: var(--muted); font-size: 1.05rem; margin: 0; }
+    /* Two-Column About & Core Values Layout */
+    .section { padding: 4rem 0; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3rem; align-items: start; }
+    .about-card { background: var(--glass); backdrop-filter: blur(12px); padding: 2rem; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 8px 24px rgba(0,0,0,0.35); }
+    .about-card h2, .values-box h2 { color: #fff !important; font-weight: 700 !important; margin-bottom: 1.2rem; font-size: 1.5rem; }
+    .about-card p { margin-bottom: 1.2rem; color: var(--muted); }
+    .mission-card { background: rgba(14,165,233,0.12); border-left: 4px solid var(--accent); padding: 1.5rem; border-radius: 8px; margin-top: 1.5rem; }
+    .mission-card h3 { color: #fff !important; font-weight: 700 !important; margin-bottom: 0.4rem; font-size: 1.15rem; }
+    .mission-card p { margin: 0; color: #e2e8f0; font-size: 0.95rem; }
+    /* Interactive Accordion Styling */
+    .accordion-item-ft { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 0.85rem; overflow: hidden; background: var(--glass); backdrop-filter: blur(12px); transition: 0.2s; }
+    .accordion-item-ft:hover { border-color: var(--accent); }
+    .accordion-btn { width: 100%; background: transparent; border: none; padding: 1.15rem 1.25rem; text-align: left; font-size: 1rem; font-weight: 600; color: #fff; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .accordion-content { padding: 0.9rem 1.25rem 1.15rem; color: var(--muted); font-size: 0.95rem; display: none; border-top: 1px solid var(--border); }
+    .accordion-content.show { display: block; }
+    /* Footer Styling */
+    footer { background: rgba(15,23,42,0.95); border-top: 1px solid var(--border); color: #94a3b8; text-align: center; padding: 1.5rem 0; font-size: 0.9rem; }
+    @media (max-width: 650px) { .nav-container { flex-direction: column; gap: 1rem; } .nav-menu { gap: 1.2rem; } }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2.2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+        Future<span>Tech</span> Solutions
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <h1>About FutureTech Solutions</h1>
+      <p>Bridging the gap between complex technology and practical business growth.</p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="section">
+    <div class="container grid-2">
+      <!-- Company Background & Mission -->
+      <div class="about-card">
+        <h2>Who We Are</h2>
+        <p>Founded by a team of passionate systems architects and software engineers, FutureTech Solutions helps growing organizations modernize legacy systems, migrate safely to the cloud, and harness data analytics.</p>
+        <p>We partner closely with startups and established businesses to turn technical challenges into competitive advantages.</p>
+        <div class="mission-card">
+          <h3>Our Mission</h3>
+          <p>To deliver accessible, forward-thinking IT consulting that empowers businesses of all sizes to thrive in an ever-evolving digital economy.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Core Values Accordion -->
+      <div class="values-box">
+        <h2>Our Core Values</h2>
+        <div class="accordion-item-ft">
+          <button class="accordion-btn" onclick="toggleAcc(this)"><span>1. Innovation First</span><span style="color: var(--accent);">&#9662;</span></button>
+          <div class="accordion-content show">We continuously research emerging technologies so our clients always stay ahead of the curve.</div>
+        </div>
+        <div class="accordion-item-ft">
+          <button class="accordion-btn" onclick="toggleAcc(this)"><span>2. Transparent Partnership</span><span style="color: var(--accent);">&#9662;</span></button>
+          <div class="accordion-content">No hidden fees or confusing tech jargon—just clear roadmaps and measurable ROI.</div>
+        </div>
+        <div class="accordion-item-ft">
+          <button class="accordion-btn" onclick="toggleAcc(this)"><span>3. Security by Design</span><span style="color: var(--accent);">&#9662;</span></button>
+          <div class="accordion-content">Data privacy and regulatory compliance are built into every project from day one.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer><div class="container">&copy; 2026 FutureTech Solutions. All rights reserved.</div></footer>
+
+  <!-- Interactive JavaScript Accordion Toggle -->
+  <script>
+    function toggleAcc(btn) { btn.nextElementSibling.classList.toggle('show'); }
+  </script>
+</body>
+</html>
