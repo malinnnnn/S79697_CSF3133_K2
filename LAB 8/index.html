@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FutureTech Solutions | Home</title>
+  <!-- 1. Local Bootswatch Bootstrap Theme -->
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <!-- 2. Custom Dark Glass Branding & Overrides -->
+  <style>
+    :root { --primary: #0f172a; --accent: #0ea5e9; --hover: #0284c7; --glass: rgba(15, 23, 42, 0.78); --border: rgba(255, 255, 255, 0.14); --muted: #cbd5e1; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    /* Background Wallpaper & Typography Overrides */
+    body { font-family: 'Segoe UI', system-ui, sans-serif !important; color: #f8fafc !important; background: linear-gradient(rgba(15,23,42,0.72), rgba(15,23,42,0.72)), url('wallpaper.jpeg') center/cover fixed !important; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+    main { flex: 1; }
+    .container { width: 90%; max-width: 1100px; margin: 0 auto; }
+    /* Navigation Bar Styling */
+    .navbar { background: rgba(15,23,42,0.9) !important; backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 1rem 0 !important; position: sticky; top: 0; z-index: 100; }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+    .brand { color: #fff !important; text-decoration: none; font-size: 1.3rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .brand span { color: var(--accent); }
+    .nav-menu { list-style: none; display: flex; gap: 2rem; margin: 0; padding: 0; }
+    .nav-menu a { color: var(--muted); text-decoration: none; font-weight: 500; transition: 0.2s; }
+    .nav-menu a:hover, .nav-menu a.active { color: var(--accent); }
+    /* Hero Banner Styling */
+    .hero { background: rgba(15,23,42,0.5); border-bottom: 1px solid var(--border); text-align: center; padding: 5rem 1rem 4rem; }
+    .hero h1 { font-size: 2.6rem; font-weight: 700 !important; color: #fff !important; margin-bottom: 1rem; }
+    .hero p { max-width: 650px; margin: 0 auto 2rem; color: var(--muted); font-size: 1.1rem; }
+    .btn-group { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+    .btn-custom { padding: 0.75rem 1.6rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: 0.2s; display: inline-block; }
+    .btn-primary-ft { background: var(--accent); color: #fff !important; }
+    .btn-primary-ft:hover { background: var(--hover); box-shadow: 0 0 15px rgba(14,165,233,0.4); }
+    .btn-outline-ft { border: 1.5px solid #fff; color: #fff !important; }
+    .btn-outline-ft:hover { background: #fff; color: var(--primary) !important; }
+    /* Interactive Stats Counter Section */
+    .stats-section { padding: 2.5rem 0 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
+    .stat-card { background: rgba(14,165,233,0.12); backdrop-filter: blur(12px); border: 1px solid rgba(14,165,233,0.35); border-radius: 12px; padding: 1.5rem; text-align: center; transition: 0.25s; }
+    .stat-card:hover { transform: translateY(-4px); background: rgba(14,165,233,0.2); }
+    .stat-number { font-size: 2.2rem; font-weight: 800; color: var(--accent); line-height: 1.2; margin-bottom: 0.3rem; }
+    .stat-label { font-size: 0.92rem; font-weight: 500; color: #f8fafc; }
+    /* Company Highlights Cards */
+    .section { padding: 4rem 0; }
+    .section-title { text-align: center; font-size: 1.9rem; font-weight: 700 !important; color: #fff !important; margin-bottom: 2.5rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.8rem; }
+    .glass-card { background: var(--glass) !important; backdrop-filter: blur(12px); border: 1px solid var(--border) !important; border-radius: 12px; padding: 2rem; box-shadow: 0 8px 24px rgba(0,0,0,0.35); transition: 0.25s; }
+    .glass-card:hover { transform: translateY(-5px); border-color: var(--accent) !important; box-shadow: 0 12px 28px rgba(14,165,233,0.2); }
+    .icon-box { width: 48px; height: 48px; background: rgba(14,165,233,0.15); border: 1px solid rgba(14,165,233,0.35); color: var(--accent); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.2rem; }
+    .glass-card h3 { color: #fff !important; font-weight: 700 !important; margin-bottom: 0.6rem; font-size: 1.2rem; }
+    .glass-card p { color: var(--muted); font-size: 0.95rem; margin: 0; }
+    /* Footer Styling */
+    footer { background: rgba(15,23,42,0.95); border-top: 1px solid var(--border); color: #94a3b8; text-align: center; padding: 1.5rem 0; font-size: 0.9rem; }
+    @media (max-width: 650px) { .nav-container { flex-direction: column; gap: 1rem; } .nav-menu { gap: 1.2rem; } .hero h1 { font-size: 2rem; } }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9" stroke-width="2.2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+        Future<span>Tech</span> Solutions
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Introduction -->
+    <section class="hero">
+      <div class="container">
+        <h1>Innovating Your Digital Future</h1>
+        <p>FutureTech Solutions is a premier IT consulting startup empowering businesses with scalable cloud architecture, cybersecurity, and custom software solutions.</p>
+        <div class="btn-group">
+          <a href="services.html" class="btn-custom btn-primary-ft">Explore Services</a>
+          <a href="contact.html" class="btn-custom btn-outline-ft">Get a Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Key Metrics Bar -->
+    <section class="stats-section">
+      <div class="container stats-grid">
+        <div class="stat-card" onmouseenter="animateCounters()"><div class="stat-number" data-target="120" data-suffix="+">0</div><div class="stat-label">Enterprise Projects</div></div>
+        <div class="stat-card" onmouseenter="animateCounters()"><div class="stat-number" data-target="99.9" data-suffix="%" data-decimal="true">0</div><div class="stat-label">Cloud Uptime SLA</div></div>
+        <div class="stat-card" onmouseenter="animateCounters()"><div class="stat-number" data-target="45" data-suffix="+">0</div><div class="stat-label">Certified Engineers</div></div>
+        <div class="stat-card" onmouseenter="animateCounters()"><div class="stat-number" data-target="24" data-suffix="/7">0</div><div class="stat-label">Active Threat Monitoring</div></div>
+      </div>
+    </section>
+
+    <!-- Company Highlights -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Why Choose FutureTech?</h2>
+        <div class="grid-3">
+          <div class="glass-card">
+            <div class="icon-box"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <h3>Agile Execution</h3>
+            <p>Rapid deployment strategies tailored to modern startup and enterprise workflows.</p>
+          </div>
+          <div class="glass-card">
+            <div class="icon-box"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Enterprise Security</h3>
+            <p>Zero-trust security frameworks built into every layer of your IT infrastructure.</p>
+          </div>
+          <div class="glass-card">
+            <div class="icon-box"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+            <h3>24/7 Expert Support</h3>
+            <p>Dedicated IT consultants ready to optimize performance around the clock.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer><div class="container">&copy; 2026 FutureTech Solutions. All rights reserved.</div></footer>
+
+  <!-- Interactive JavaScript Counter Animation -->
+  <script>
+    function animateCounters() {
+      document.querySelectorAll('.stat-number').forEach(c => {
+        const target = parseFloat(c.dataset.target), suffix = c.dataset.suffix || '', dec = c.dataset.decimal === 'true', step = target / 40;
+        let cur = 0;
+        const t = setInterval(() => {
+          cur += step;
+          if (cur >= target) { c.textContent = (dec ? target.toFixed(1) : Math.round(target)) + suffix; clearInterval(t); }
+          else { c.textContent = (dec ? cur.toFixed(1) : Math.floor(cur)) + suffix; }
+        }, 30);
+      });
+    }
+    window.addEventListener('DOMContentLoaded', animateCounters);
+  </script>
+</body>
+</html>
