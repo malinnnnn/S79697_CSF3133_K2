@@ -1,126 +1,121 @@
+/* 1. Theme Variables & Bootstrap Overrides */
 :root {
-  --brand: #0E7490;
-  --bs-primary: #0E7490;
-  --bs-primary-rgb: 14, 116, 144;
-  --brand-dark: #0B3C49;
-  --brand-sand: #FDF6E7;
-  --brand-accent: #F2B544;
-  --bs-body-color: #22333B;
+  --brand-primary: #4F26E3;
+  --brand-dark: #25156B;
+  --brand-accent: #FBBF24;
+  --brand-accent-hover: #F59E0B;
+  --bs-primary: #4F26E3;
+  --bs-primary-rgb: 79, 38, 227;
+  --bs-body-font-family: 'Inter', Arial, sans-serif;
+  --bs-body-color: #1F2937;
 }
 
-html {
-  scroll-behavior: smooth;
+/* 2. Typography & Base Rules */
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: 'Poppins', sans-serif;
 }
 
-body {
-  color: var(--bs-body-color);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+p {
+  line-height: 1.6;
 }
 
-h1, h2, .display-4 {
-  font-family: Georgia, "Times New Roman", serif;
+/* 3. Navigation Bar Styling */
+.custom-navbar {
+  background-color: var(--brand-primary);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
 }
 
-.brand-navbar,
-.brand-footer {
-  background-color: var(--brand-dark);
+.navbar-brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
 }
 
 .navbar-dark .navbar-nav .nav-link {
   color: rgba(255, 255, 255, 0.85);
-  border-bottom: 2px solid transparent;
-  padding-bottom: 0.25rem;
-  transition: color 0.2s ease, border-color 0.2s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
 }
 
 .navbar-dark .navbar-nav .nav-link:hover,
 .navbar-dark .navbar-nav .nav-link.active {
   color: var(--brand-accent);
-  border-bottom-color: var(--brand-accent);
-}
-
-.btn-brand-accent {
-  background-color: var(--brand-accent);
-  border-color: var(--brand-accent);
-  color: #1F2933;
   font-weight: 600;
 }
 
-.btn-brand-accent:hover,
-.btn-brand-accent:focus {
-  background-color: #E0A332;
-  border-color: #E0A332;
+/* 4. Hero Header Section */
+/* 4. Hero Header Section */
+.hero-header {
+  background-image: linear-gradient(rgba(37, 21, 107, 0.78), rgba(79, 38, 227, 0.78)), url('../background.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 5. Custom Branded Buttons */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #111827;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: var(--brand-accent-hover);
+  border-color: var(--brand-accent-hover);
   color: #111827;
 }
 
-.hero-slide {
-  height: 440px;
+/* 6. Product Cards & Product Images */
+.card {
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.product-img {
+  height: 155px;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
-.hero-slide-1 {
-  background-image: linear-gradient(rgba(11, 60, 73, 0.55), rgba(11, 60, 73, 0.55)), url('../images/wakeup.jpeg');
+.product-img-1 {
+  background-image: url('../wireless.jpeg');
+  background-position: center 20%;
 }
 
-.hero-slide-2 {
-  background-image: linear-gradient(rgba(11, 60, 73, 0.55), rgba(11, 60, 73, 0.55)), url('../images/pantaibatuburuk.jpeg');
+.product-img-2 {
+  background-image: url('../usb.jpeg');
 }
 
-.hero-slide-3 {
-  background-image: linear-gradient(rgba(11, 60, 73, 0.55), rgba(11, 60, 73, 0.55)), url('../images/nasidagang.jpeg');
+.product-img-3 {
+  background-image: url('../stand.jpeg');
+  background-size: contain;
+  background-position: center;
+  background-color: #ffffff;
 }
 
-.hero-text {
-  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
-}
-
-.bg-brand-sand {
-  background-color: var(--brand-sand);
-}
-
-.featured-room-card {
-  border: 2px solid var(--brand);
-}
-
-.badge-popular {
-  background-color: var(--brand-accent);
-  color: #1F2933;
-}
-
-.room-img-placeholder {
-  height: 170px;
+/* 7. Contact & Footer Styling */
+.contact-section {
+  background-image: linear-gradient(rgba(238, 242, 255, 0.85), rgba(238, 242, 255, 0.85)), url('../background.jpeg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
-.room-img-1 {
-  background-image: url('../images/gardenroom.jpeg');
-}
-
-.room-img-2 {
-  background-image: url('../images/seaview.jpeg');
-  background-position: center 80%;
-}
-
-.room-img-3 {
-  background-image: url('../images/familychalet.jpeg');
-}
-
-
-.footer-link {
-  color: rgba(255, 255, 255, 0.8);
-  text-decoration: underline;
-}
-
-.footer-link:hover {
-  color: var(--brand-accent);
-}
-.bg-resort-photo {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.68), rgba(255, 255, 255, 0.68)), url('../images/resort.jpeg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+footer {
+  background-color: var(--brand-dark);
+  color: #F9FAFB;
+  text-align: center;
+  padding: 28px 0;
 }
